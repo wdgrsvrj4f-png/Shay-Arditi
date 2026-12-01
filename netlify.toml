@@ -12,8 +12,9 @@
   external_node_modules = ["@sparticuz/chromium", "israeli-bank-scrapers", "puppeteer", "puppeteer-core"]
   included_files = ["node_modules/@sparticuz/chromium/bin/**"]
 
-[functions."card-schedule"]
-  schedule = "0 3 * * *"
+# Daily card sync schedule removed — no more automatic 5am runs or Telegram messages
+# [functions."card-schedule"]
+#   schedule = "0 3 * * *"
 
 [[redirects]]
   from = "/api/budget"
